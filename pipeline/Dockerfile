@@ -11,7 +11,7 @@
 # ---------------------------------------------------------------------------
 # GDAL base. Every GDAL-based stage below builds from this one, so the pin
 # lives in one place.
-FROM ghcr.io/osgeo/gdal:ubuntu-small-3.13.3@sha256:64250faf833c06d4b21afce4c27190039ba7ab58d70f0eebc87cf77d929c0b40 AS gdal
+FROM ghcr.io/osgeo/gdal:ubuntu-small-3.13.4@sha256:8e046b5a136714258d371e3b6b56a231832654ed05bf101a116d92db1effa1bf AS gdal
 
 # ---------------------------------------------------------------------------
 # Build tippecanoe from a pinned release tag, checked against its commit.
