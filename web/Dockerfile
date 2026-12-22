@@ -12,7 +12,7 @@
 
 # ---------------------------------------------------------------------------
 # Build the static app into /app/dist.
-FROM node:26.13.1-bookworm-slim@sha256:5df79989ed685e09f0a98019db4cebfb22fb9df1a53c0161664a011f7ff6b0f1 AS build
+FROM node:26.15.1-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS build
 WORKDIR /app
 
 # Dependencies first, so source edits do not re-run npm ci.
